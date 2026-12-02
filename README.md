@@ -14,4 +14,4 @@ The interface's responsiveness was tested in a browser across widths ranging fro
 
 ## Publication
 * **GitHub Pages:**
-https://github.com/dvoretskayaok-ari/home-work-10.git
+https://dvoretskayaok-ari.github.io/home-work-10/

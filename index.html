@@ -11,8 +11,8 @@
 
 <body>
     <header class="header container">
-        <nav class="header__nav">
-            <input type="checkbox" class="visually-hidden" id="nav-toggle">
+
+        <nav class="header__nav" aria-label="Main menu">
             <ul class="header__list">
                 <li class="header__item">
                     <a href="#" class="header__link header__link--active">home</a>
@@ -30,8 +30,19 @@
                     <a href="#" class="header__link">contacts</a>
                 </li>
             </ul>
-            <label for="nav-toggle" class="menu__toggle"><span></span><span></span><span></span></label>
         </nav>
+        <details class="mobile__menu">
+            <summary class="mobile__menu-toggle">menu</summary>
+            <nav class="nav__mobile" aria-label="mobile-menu">
+                <ul class="nav__mobile-list">
+                    <li><a href="#home" class="header__link header__link--active">home</a></li>
+                    <li><a href="#about" class="header__link">about</a></li>
+                    <li><a href="#works" class="header__link">works</a></li>
+                    <li><a href="#process" class="header__link">process</a></li>
+                    <li><a href="#contacts" class="header__link">contacts</a></li>
+                </ul>
+            </nav>
+        </details>
 
     </header>
     <main class="main">

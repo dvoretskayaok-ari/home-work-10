@@ -41,16 +41,6 @@ body {
     padding: 0 calc(50vw - calc(var(--container-size) / 2));
 }
 
-.visually-hidden {
-    position: absolute;
-    width: 0px;
-    height: 0px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    border: 0;
-}
 
 .button {
     background-color: var(--accent-color);
@@ -123,6 +113,34 @@ body {
 .header__link.header__link--active {
     font-weight: 500;
     color: var(--accent-color);
+}
+
+.mobile__menu {
+    display: none;
+}
+
+.mobile__menu summary {
+    cursor: pointer;
+}
+
+.mobile__menu-toggle {
+    text-transform: uppercase;
+}
+
+.nav__mobile {
+    display: grid;
+    gap: 0.5rem;
+    padding-block: 0.75rem;
+}
+
+.mobile__menu summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+.nav__mobile-list {
+    padding: 0;
+    list-style: none;
 }
 
 .hero {
@@ -274,6 +292,10 @@ body {
     cursor: pointer;
 }
 
+.work__button:hover {
+    background-color: var(--text-color-primary);
+}
+
 .footer {
     background-color: var(--accent-color);
     color: var(--text-color1);
@@ -294,10 +316,6 @@ body {
     padding-bottom: 50px;
 }
 
-.menu__toggle {
-    display: none;
-}
-
 @media screen and (max-width: 1200px) {
     :root {
         --container-size: 900px;
@@ -314,62 +332,19 @@ body {
         padding-top: 50px;
     }
 
-    .header__list {
-        position: absolute;
-        top: -250vh;
-        flex-direction: column;
-        align-items: center;
-        gap: 20px;
-        left: 0;
-        width: 100%;
-        background-color: var(--text-color-primary);
-        padding-top: 50px;
-        padding-bottom: 50px;
-        transition: top 0.5s;
-
+    .header__nav {
+        display: none;
     }
 
-    .menu__toggle {
-        position: relative;
+    .mobile__menu {
         display: block;
-        cursor: pointer;
-        z-index: 10;
-        width: 30px;
-        height: 16px;
     }
 
-    .menu__toggle span {
-        position: absolute;
-        display: block;
-        width: 30px;
-        height: 4px;
-        background-color: var(--text-color);
-        transition: rotate 0.5s;
-        translate: -50% -50%;
-        top: 100%;
-        left: 50%;
-
-    }
-
-    .menu__toggle span:nth-child(2) {
-        top: 0;
-    }
-
-    .menu__toggle span:nth-child(3) {
-        top: 50%;
-    }
-
-    #nav-toggle:checked~.header__list {
-        top: 0;
-    }
-
-    #nav-toggle:checked~.menu__toggle span {
-        rotate: 225deg;
-        top: 50% !important;
-    }
-
-    #nav-toggle:checked~.menu__toggle span:last-child {
-        rotate: -225deg;
+    .nav__mobile {
+        display: flex;
+        justify-content: left;
+        gap: 1rem;
+        padding-block: 0;
     }
 
     .hero {
